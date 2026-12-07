@@ -24,5 +24,6 @@ keystore.properties
 
 # Data taken from the phone (may contain passenger details)
 phone-data/
+VoiceRide-capture*
 screenshots/
 *.log

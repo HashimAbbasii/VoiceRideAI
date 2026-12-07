@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VoiceRide</string>
+    <string name="play_sample">🔊</string>
+    <string name="voice_settings">Voice settings</string>
+    <string name="status_loading">Loading voice…</string>
+    <string name="status_ready">Urdu voice ready. Engine: %1$s</string>
+    <string name="status_no_urdu">No Urdu voice found. Open Voice settings and install Urdu.</string>
+    <string name="status_failed">Speech failed. Check Voice settings.</string>
+
+    <!-- Yango test section: used by the helper, not the driver. -->
+    <string name="screen_reader_description">Test only: Yango ki screen ka text phone par record karta hai. Koi button nahi dabata.</string>
+    <string name="section_test">Yango test (madadgar ke liye)</string>
+    <string name="notification_access">1. Notification ijazat</string>
+    <string name="accessibility_access">2. Screen parhne ki ijazat</string>
+    <string name="capture_switch">3. Record karna</string>
+    <string name="test_notification">Test notification</string>
+    <string name="export_capture">File Download mein save karein</string>
+    <string name="delete_capture">Record mitayein</string>
+    <string name="capture_status">Notification ijazat: %1$s\nScreen ijazat: %2$s\nNotifications record: %3$d\nScreens record: %4$d</string>
+    <string name="yes">haan</string>
+    <string name="no">nahi</string>
+    <string name="exported">Save ho gayi: Download/%1$s</string>
+    <string name="nothing_to_export">Abhi kuch record nahi</string>
+    <string name="deleted">Record mita diya</string>
+
+    <!-- Sample only. Urdu script, so the Urdu voice pronounces it correctly. -->
+    <string name="sample_ride">آپ کے پاس نئی رائیڈ آئی ہے۔ مسافر تین کلومیٹر دور ہے۔ منزل بلیو ایریا ہے۔ کرایہ پانچ سو روپے ہے۔</string>
+</resources>
