@@ -1,0 +1,28 @@
+# Gradle / Android build output
+.gradle/
+build/
+.kotlin/
+.cxx/
+.externalNativeBuild/
+captures/
+*.apk
+*.aab
+
+# Local machine settings
+local.properties
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Secrets and signing keys
+*.jks
+*.keystore
+keystore.properties
+.env
+.claude/settings.local.json
+
+# Data taken from the phone (may contain passenger details)
+phone-data/
+screenshots/
+*.log
