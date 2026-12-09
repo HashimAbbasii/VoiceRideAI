@@ -5,9 +5,12 @@ The project owner supervises and approves. Explain things to them in simple Roma
 
 ## Current decisions
 - The app only **speaks** ride information in Urdu. The driver presses all buttons himself.
+- The driver may pick an Urdu or a Hindi voice (he had trouble with the accent). Only offline voices.
 - The app never taps, accepts or rejects anything.
 - No voice commands or microphone in the first version.
-- **Yango first.** No inDrive support without written permission from inDrive (see docs/feasibility.md).
+- Supports **Yango and inDrive**, read-only for both. The owner added inDrive on 2026-12-08 after asking at an
+  inDrive office (verbal answer, nothing written). The written terms still prohibit it, so the account risk
+  remains and the driver must be told (see docs/feasibility.md).
 - Target device: Samsung Galaxy A17. Native Android, Kotlin. Test on the physical phone, no emulator.
 
 ## Rules

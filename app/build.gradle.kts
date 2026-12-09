@@ -10,8 +10,8 @@ android {
         applicationId = "com.voiceride.ai"
         minSdk = 29
         targetSdk = 37
-        versionCode = 2
-        versionName = "0.2-yango-capture-test"
+        versionCode = 10
+        versionName = "0.10-beta"
     }
 }
 

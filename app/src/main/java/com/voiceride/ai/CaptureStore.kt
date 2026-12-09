@@ -9,19 +9,17 @@ import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
 
-/** Test-only record of what the Yango app exposes. Stays in private app storage. */
+/** Test-only record of what the ride apps expose. Stays in private app storage. */
 object CaptureStore {
 
-    const val YANGO_PACKAGE = "com.yango.driver"
-
     private const val FILE = "capture.txt"
-    private const val MAX_BYTES = 2_000_000L
+    private const val MAX_BYTES = 5_000_000L
     private const val PREFS = "capture"
     private const val ENABLED = "enabled"
 
     /** Our own package is included so the helper can check that capture works without Yango. */
     fun isTarget(context: Context, packageName: CharSequence?): Boolean =
-        packageName?.toString().let { it == YANGO_PACKAGE || it == context.packageName }
+        RideApp.of(packageName) != null || packageName?.toString() == context.packageName
 
     fun isEnabled(context: Context): Boolean =
         context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).getBoolean(ENABLED, false)

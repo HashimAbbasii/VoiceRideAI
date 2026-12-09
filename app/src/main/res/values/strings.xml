@@ -1,29 +1,53 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">VoiceRide</string>
-    <string name="play_sample">🔊</string>
-    <string name="voice_settings">Voice settings</string>
-    <string name="status_loading">Loading voice…</string>
-    <string name="status_ready">Urdu voice ready. Engine: %1$s</string>
-    <string name="status_no_urdu">No Urdu voice found. Open Voice settings and install Urdu.</string>
-    <string name="status_failed">Speech failed. Check Voice settings.</string>
+    <string name="tagline">Aap ka Urdu madadgar</string>
+    <string name="open_yango">▶  Yango kholein</string>
+    <string name="open_indrive">▶  inDrive kholein</string>
+    <string name="play_sample">🔊  Namoona awaz</string>
+    <string name="change_voice">🗣  Awaz badlein</string>
+    <string name="voice_selected">Awaz %1$d / %2$d (%3$s)</string>
+    <string name="speak_status">Halat sunein</string>
+    <string name="headline_ready">Assistant tayar hai</string>
+    <string name="headline_setup">Setup baqi hai</string>
+    <string name="app_missing">Yeh app is phone par nahi mili</string>
+    <string name="status_failed">Awaz nahi chali. Urdu voice check karein.</string>
+    <string name="assistant_running">VoiceRide chalu hai</string>
 
-    <!-- Yango test section: used by the helper, not the driver. -->
-    <string name="screen_reader_description">Test only: Yango ki screen ka text phone par record karta hai. Koi button nahi dabata.</string>
-    <string name="section_test">Yango test (madadgar ke liye)</string>
-    <string name="notification_access">1. Notification ijazat</string>
-    <string name="accessibility_access">2. Screen parhne ki ijazat</string>
-    <string name="capture_switch">3. Record karna</string>
+    <!-- Setup card, used by the helper. -->
+    <string name="section_setup">Setup (madadgar ke liye)</string>
+    <string name="step_notification">Notification ijazat</string>
+    <string name="step_screen">Screen parhne ki ijazat</string>
+    <string name="step_voice">Urdu awaz</string>
+    <string name="step_battery">⚙  Battery: \"Unrestricted\" karein</string>
+    <string name="step_done">✓  %1$s</string>
+    <string name="step_pending">●  %1$s (baqi)</string>
+
+    <!-- Ride test card. -->
+    <string name="screen_reader_description">Yango ya inDrive ki saamne wali ride parh kar sunata hai. Test ke dauran in ki screen ka text phone par record karta hai. Koi button nahi dabata.</string>
+    <string name="section_test">Ride test</string>
+    <string name="capture_switch">Record karna</string>
     <string name="test_notification">Test notification</string>
     <string name="export_capture">File Download mein save karein</string>
     <string name="delete_capture">Record mitayein</string>
-    <string name="capture_status">Notification ijazat: %1$s\nScreen ijazat: %2$s\nNotifications record: %3$d\nScreens record: %4$d</string>
-    <string name="yes">haan</string>
-    <string name="no">nahi</string>
+    <string name="capture_status">Notifications record: %1$d\nScreens record: %2$d</string>
     <string name="exported">Save ho gayi: Download/%1$s</string>
     <string name="nothing_to_export">Abhi kuch record nahi</string>
     <string name="deleted">Record mita diya</string>
 
-    <!-- Sample only. Urdu script, so the Urdu voice pronounces it correctly. -->
-    <string name="sample_ride">آپ کے پاس نئی رائیڈ آئی ہے۔ مسافر تین کلومیٹر دور ہے۔ منزل بلیو ایریا ہے۔ کرایہ پانچ سو روپے ہے۔</string>
+    <!-- Spoken. Urdu script, so the Urdu voice pronounces it correctly. -->
+    <string name="yango_alert">یانگو سے نئی اطلاع آئی ہے۔ فون دیکھیں۔</string>
+    <string name="indrive_alert">ان ڈرائیو سے نئی اطلاع آئی ہے۔ فون دیکھیں۔</string>
+    <string name="test_alert">یہ ٹیسٹ اطلاع ہے۔</string>
+    <string name="spoken_ready">اسسٹنٹ تیار ہے۔ یانگو کے لیے لال بٹن دبائیں۔ ان ڈرائیو کے لیے ہرا بٹن دبائیں۔</string>
+    <string name="spoken_setup">سیٹنگ ابھی مکمل نہیں۔ کسی مددگار سے کہیں۔</string>
+    <!-- English addresses are mixed in, to check how the Urdu voice reads them. -->
+    <string name="sample_ride">اسکرین پر لکھا ہے۔ Saddar Bazaar, Rawalpindi۔ 3 km۔ Blue Area, Islamabad۔ PKR 500۔</string>
+    <string name="ride_intro">رائیڈ۔</string>
+    <string name="speaker_on">آواز چالو۔</string>
+    <string name="speaker_off">آواز بند۔</string>
+    <string name="speaker_button">Awaz chalu ya band</string>
+    <string name="screen_intro">اسکرین پر لکھا ہے۔</string>
+    <string name="screen_empty">اسکرین پر کچھ نہیں پڑھا جا سکا۔</string>
+    <string name="open_ride_app">پہلے یانگو یا ان ڈرائیو کھولیں۔</string>
 </resources>

@@ -8,7 +8,12 @@ Yeh documents aur web research par mabni hai. Phone par abhi kuch test nahi hua.
 - Section 7.12 mana karta hai: "using unauthorised external programs, scripts, plug-ins, bots or emulators"
 - Section 8.2: warning se lekar permanent Profile Blocking tak. Section 8.4: naya account roka ja sakta hai.
 
-Hamari raye: sirf sunane wali app bhi is mein aati hai. Likhit ijazat ke baghair inDrive support nahi banayenge.
+Hamari raye: sirf sunane wali app bhi is mein aati hai.
+
+**Owner ka faisla (8 December 2026):** owner ne bataya ke office ja kar poocha aur koi masla nahi bataya gaya,
+is liye inDrive support jor diya (sirf parhna aur bolna). Yeh jawab **zubani** hai, likh kar kuch nahi mila,
+aur upar wali shartein badli nahi. Account block hone ka khatra baqi hai; driver ko batana zaroori hai.
+Ho sake to inDrive support se yehi jawab likh kar lein (message neeche hai).
 
 ## Yango: aage barh sakte hain, ehtiyat se
 [Yango Pro License, Pakistan](https://yango.com/legal/yangopro_mobile_agreement/en/), dated 26 May 2026:

@@ -8,7 +8,12 @@ Woh inDrive Driver aur Yango Driver use karta hai.
 - Samsung Galaxy A17 (Android version abhi confirm karna hai)
 - Gaari chalate waqt internet maujood hota hai
 
-## Pehla version (sirf Yango)
+## Pehla version (Yango aur inDrive)
+- Sirf saamne wali ride sunana: home par sab ek ek karke, select par sirf wohi, nayi request bhi
+- Ride uthane ke baad khamosh, destination par ride khatam hone tak
+- Welcome ya koi faltu awaz nahi
+- Floating speaker button se awaz chalu/band (v0.10)
+- (v0.9 mein bana, bina pickup/manzil label ke; asal screens par test baqi)
 - Nayi ride ka pata lagana
 - Kiraya, pickup aur destination Urdu mein sunana (sirf jo pakki tarah mile)
 - Batana ke kaun sa button kis kaam ka hai
@@ -20,7 +25,6 @@ Destination Blue Area hai. Kiraya 500 rupay hai."
 ## Pehle version mein nahi
 - App ka khud button dabana
 - Voice commands aur microphone
-- inDrive (ijazat ke baghair)
 - Punjabi
 
 ## Baad mein soch sakte hain

@@ -1,34 +1,55 @@
-# Yango capture test
+# Driver ke phone par test (v0.10 beta): Yango aur inDrive
 
-Maqsad: dekhna ke nayi ride aane par Yango se kya maloomat milti hai.
-App sirf parhti hai. Koi button nahi dabati. App ke paas internet ki ijazat nahi.
+## Is version mein kya hai
+- **Jo ride saamne hai sirf wohi** parhta hai (kiraya, distance/time aur pata wali screen)
+- Home par jitni rides nazar aayen, upar se ek ek karke sab. Nayi request bhi
+- Ride select karne par peeche wali list band, select wali parhta hai. Back par dobara home wali
+- Ride utha lene par **band**, ride khatam hone par chalu. **Yeh hissa andaze par hai:** sirf English alfaz
+  pehchanta hai ("I've arrived", "Start ride", "Complete ride" waghera). Chalu na ho to slaiti button dabayein
+- App saamne na ho aur nayi notification aaye to "نئی اطلاع آئی ہے، فون دیکھیں"
+- Welcome hata diya
+- "Awaz badlein": phone mein mojood Urdu aur Hindi awazon mein se driver sun kar chune. Hindi awaz ke liye:
+  Speech Services by Google > Install voice data > Hindi
+- **Floating speaker button** (Yango/inDrive ke upar): hara = chalu, lal = band, slaiti = trip ki wajah se
+  khamosh. Dabane par "آواز بند" / "آواز چالو". Dabaye rakhein to screen ka text. Ungli se hata bhi sakte hain
+- Ride ki maloomat record karna (test ke liye)
+- **Pickup aur manzil ka naam le kar nahi batata**, sirf screen ki tarteeb mein parhta hai.
+  Yeh asal screens ka record dekhne ke baad banega. Asal screen par abhi test nahi hua.
+
+App sirf parhti aur bolti hai. Dono apps ke andar koi button nahi dabati. Internet ki ijazat nahi.
 
 ## Pehle
-- Driver ko samjhayein ke test us ke asal Yango account par hai aur khatra sifar nahi. Us ki razamandi lein.
-- Gaari chalate waqt phone set na karein.
+- Driver ko saaf batayein: test us ke asal accounts par hai. inDrive ki likhit shartein aisi app se mana
+  karti hain (ijazat sirf zubani hai), is liye account block ho sakta hai. Razamandi lein.
+- Gaari khari ho tab setup karein.
 
-## Install aur ijazat
-1. APK phone ke Download folder mein copy karein, My Files se install karein.
-2. App kholein.
-3. "Notification ijazat" dabayein aur VoiceRide on karein.
-4. "Screen parhne ki ijazat" dabayein, VoiceRide on karein.
-5. "Restricted setting" likha aaye: Settings > Apps > VoiceRide > upar teen nuqte > Allow restricted settings.
-   Phir step 3 aur 4 dobara.
+## Install aur setup
+1. APK A17 par bhejein aur install karein ("More details > Install anyway"). Auto Blocker roke to thori der band karein.
+2. VoiceRide kholein. "Setup" card ki har line ko tap karke poora karein:
+   - Notification ijazat
+   - Screen parhne ki ijazat ("Restricted setting" aaye to: Settings > Apps > VoiceRide > ⋮ > Allow restricted settings)
+   - Urdu awaz (Speech Services by Google > Urdu voice data)
+   - Battery: Unrestricted
+   - Agar pehle "VoiceRide shortcut" on kiya tha to **off** kar dein (ab app ka apna button hai)
+3. Wapas app mein aayein. Gola **hara** ho aur "Assistant tayar hai" likha ho.
 
-## Khud check (Yango ke baghair)
-1. "Record karna" on karein.
-2. "Test notification" dabayein (pehli dafa ijazat de kar dobara dabayein).
-3. Neeche "Notifications record" aur "Screens record" 0 se zyada hone chahiye.
-4. "Record mitayein" dabayein.
+## Check
+1. Gole ko dabayein: halat Urdu mein sunai de.
+2. "Record karna" on, "Test notification" dabayein: "یہ ٹیسٹ اطلاع ہے" sunai de aur ginti barhe. Phir "Record mitayein".
 
 ## Asal test
-1. "Record karna" on karein, Yango kholein, driver aam tareeqe se kaam kare.
-2. 3 se 5 rides aane dein (kuch Yango khula ho, kuch band/peeche).
-3. VoiceRide mein "Record karna" **off** karein.
-4. "File Download mein save karein" dabayein.
+1. "Record karna" on karein.
+2. Lal button se Yango, hare button se inDrive kholein.
+3. Har app mein 3 se 5 rides aane dein (kuch app khuli ho, kuch peeche).
+4. Note karein: home ki sab rides parhi? select par sirf wohi? back par dobara home wali? ride uthane par band
+   hui? khatam hone par chalu hui? kai rides ki lines aapas mein mili? faltu mein boli?
+5. VoiceRide mein record **off**, phir "File Download mein save karein".
+
+Har din kaam shuru karte waqt (aur phone restart ke baad) VoiceRide ek dafa kholein.
 
 ## Baad mein
-- File PC par `phone-data/` folder mein rakhein (yeh Git mein nahi jata).
-- Phone number aur email chhupa diye jate hain, lekin **passenger ka naam ya address file mein reh sakta hai**.
-  File kisi ko forward na karein aur kaam ke baad mita dein.
-- Phone par: "Record mitayein", Download wali file delete, dono ijazatein off, Auto Blocker wapas on.
+- File PC par `phone-data/` folder mein rakhein (Git mein nahi jati).
+- Phone number aur email chhupa diye jate hain, lekin passenger ka naam ya address reh sakta hai.
+  File forward na karein, kaam ke baad mita dein.
+- Test khatam: "Record mitayein", Download wali file delete, Auto Blocker wapas on.
+  Agar assistant istemal nahi karna to dono ijazatein off.

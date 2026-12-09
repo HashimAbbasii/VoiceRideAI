@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Spoken by a Hindi voice. Same sentences as in strings.xml, written in Devanagari. -->
+    <string name="yango_alert_hi">यांगो से नया नोटिफ़िकेशन आया है। फ़ोन देखें।</string>
+    <string name="indrive_alert_hi">इन ड्राइव से नया नोटिफ़िकेशन आया है। फ़ोन देखें।</string>
+    <string name="test_alert_hi">यह टेस्ट नोटिफ़िकेशन है।</string>
+    <string name="spoken_ready_hi">असिस्टेंट तैयार है। यांगो के लिए लाल बटन दबाएँ। इन ड्राइव के लिए हरा बटन दबाएँ।</string>
+    <string name="spoken_setup_hi">सेटिंग अभी पूरी नहीं हुई। किसी मददगार से कहें।</string>
+    <string name="sample_ride_hi">स्क्रीन पर लिखा है। Saddar Bazaar, Rawalpindi। 3 km। Blue Area, Islamabad। PKR 500।</string>
+    <string name="ride_intro_hi">राइड।</string>
+    <string name="speaker_on_hi">आवाज़ चालू।</string>
+    <string name="speaker_off_hi">आवाज़ बंद।</string>
+    <string name="screen_intro_hi">स्क्रीन पर लिखा है।</string>
+    <string name="screen_empty_hi">स्क्रीन पर कुछ नहीं पढ़ा जा सका।</string>
+    <string name="open_ride_app_hi">पहले यांगो या इन ड्राइव खोलें।</string>
+</resources>
