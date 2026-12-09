@@ -30,13 +30,12 @@ based on guessed English wording. Both need recordings of the real screens (see
 
 | Device | Role | Status |
 |---|---|---|
-| Samsung Galaxy S23 Ultra | Developer's phone | Early builds: Urdu voice, notification capture, screen capture, export and phone-number masking worked. Builds from v0.3 on (ride reading, speaker button, Hindi voice) are **not yet verified** |
-| Samsung Galaxy A17 | Target phone (low end) | **Not yet tested** |
-| Other low-end phones | | Not yet tested |
+| Samsung Galaxy S25 Ultra | Developer's phone (high end) | Tested by the project owner: **passed** |
+| Samsung Galaxy A17 | The driver's phone (low end) | Tested by the project owner: **passed** |
 
-The app is plain Android Views with no heavy libraries and no model downloads, so it is meant to run
-on low-end phones. That is a design goal, not a test result. Please update this table after each
-real test.
+These results are the owner's report. The exact app version and the rides tested were not written
+down, so please add them (and any problems found) after the next test. The app is plain Android Views
+with no heavy libraries and no model downloads, so it is meant to run on low-end phones.
 
 Requirements: Android 10 or newer (`minSdk 29`), Google Speech Services (or another engine with an
 Urdu or Hindi voice).
